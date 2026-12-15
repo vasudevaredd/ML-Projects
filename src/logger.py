@@ -10,8 +10,9 @@ LOG_FILE_PATH=os.path.join(logs_path,LOG_FILE)
 
 logging.basicConfig(
     filename=LOG_FILE_PATH,
-    format="[%(asctime)s] %(lineno)d %(name)s -%(messages)s",
-    level=logging.INFO
+    format="[%(asctime)s] %(lineno)d %(name)s -%(message)s",
+    level=logging.INFO,
+    force=True
 )
 
 if __name__=="__main__":
